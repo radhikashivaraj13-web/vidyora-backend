@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+
+google-genai
+chromadb
+
+langgraph
+langchain-core
+langchain-text-splitters
+
+pymupdf
+sympy
+rank-bm25

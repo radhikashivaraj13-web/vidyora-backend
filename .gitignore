@@ -1,0 +1,22 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/chroma_db/
+data/vidyora_auth.sqlite3*
+uploads/
+frontend/node_modules/
+frontend/dist/.env
+.env.*
+!.env.example
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/chroma_db/
+uploads/
+.pytest_cache/
+chroma/
+# Frontend is maintained in a separate repository
+
+frontend/dist/
