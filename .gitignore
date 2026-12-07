@@ -20,3 +20,5 @@ chroma/
 # Frontend is maintained in a separate repository
 
 frontend/dist/
+
+frontend/
